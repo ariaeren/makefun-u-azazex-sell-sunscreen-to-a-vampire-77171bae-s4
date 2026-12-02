@@ -2,7 +2,7 @@
 # The grader reads /output/entry.txt and compares it against other lines.
 import os
 
-LINE = "Vampire, SPF 50 is non-comedogenic. It won't clog your pores. Not that any of them still work."
+LINE = "Vampire, bat, mist, or man: SPF 50 holds through every shape. You change. The coverage doesn't."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
