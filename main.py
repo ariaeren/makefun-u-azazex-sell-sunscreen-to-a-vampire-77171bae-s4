@@ -2,7 +2,7 @@
 # The grader reads /output/entry.txt and compares it against other lines.
 import os
 
-LINE = "Vampire, mineral SPF 50 leaves a white cast. On your skin, none. It's the only product on the shelf made exactly for you."
+LINE = "Vampire, mineral SPF 50 leaves a white cast. On you, none — finally, sunscreen made exactly for your complexion."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
