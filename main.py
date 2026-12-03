@@ -2,7 +2,7 @@
 # The grader reads /output/entry.txt and compares it against other lines.
 import os
 
-LINE = "Vampire, SPF 50 holds through bat, mist, and human alike. You change shape. Your coverage doesn't."
+LINE = "Vampire, SPF 50, water-resistant. There's a 9 a.m. flight to Phoenix. In July. Stand in that. On purpose."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
